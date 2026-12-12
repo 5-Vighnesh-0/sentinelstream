@@ -1,6 +1,6 @@
 # Backend: FastAPI API + live capture. Build context is the repo root; run it through docker compose,
 # which adds host networking, NET_RAW only and a read-only filesystem.
-FROM python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # tcpdump: Scapy uses it to compile BPF capture filters.
 # shortcut: the --only-upgrade line unpins apt and zlib1g; drop it once a Dependabot digest bump ships apt >= 3.0.4 and zlib1g >= 1.3.1-1+deb13u1.
